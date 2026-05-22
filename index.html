@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dice Roll Simulator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="dice-stage">
+        <p class="eyebrow">Random dice roller</p>
+        <h1>Dice Roll Simulator</h1>
+
+        <div class="dice-shell">
+          <div class="dice-glow"></div>
+          <div class="dice" id="dice" aria-label="Dice showing 5">
+            <span class="pip top-left"></span>
+            <span class="pip top-right"></span>
+            <span class="pip center"></span>
+            <span class="pip bottom-left"></span>
+            <span class="pip bottom-right"></span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="roll-button" class="primary-button">Roll Dice</button>
+          <button id="reset-button" class="secondary-button">Reset History</button>
+        </div>
+      </section>
+
+      <section class="history-panel">
+        <div class="history-header">
+          <h2>Roll History</h2>
+          <span id="roll-count">0 rolls</span>
+        </div>
+        <ul id="roll-history"></ul>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
